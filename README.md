@@ -1,9 +1,10 @@
-# Midnight Atlas
+<h1 align="center">Midnight Atlas</h1>
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23502951.svg)](https://doi.org/10.5281/zenodo.23502951)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.23502951"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23502951.svg" alt="DOI"></a>
+</p>
 
-A one-page map of the MidnightDev agent stack: which repo owns what, where memory is allowed to
-live, and the one rule every node follows.
+<p align="center"><b>A one-page map of the MidnightDev agent stack: which repo owns what, where memory is allowed to live, and the one rule every node follows.</b></p>
 
 > The model drafts. It does not own accept, post, pay, publish, remember, or promote.
 
@@ -41,3 +42,7 @@ public map.
 npm install
 npm run dev   # http://localhost:8080
 ```
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
